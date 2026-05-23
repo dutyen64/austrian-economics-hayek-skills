@@ -2,7 +2,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-**奥地利学派宏观数据 AI 分析技能库** — 以官方宏观经济统计数据为事实基础，以奥地利学派理论为解释框架，重点深耕哈耶克思想体系。适用于 [Cursor](https://cursor.com) Agent Skills 及同类 AI 编码助手。
+**奥地利学派宏观数据 AI 分析技能库** — 以官方宏观经济统计数据为事实基础，以奥地利学派理论为解释框架，重点深耕哈耶克思想体系。适用于 [Claude](https://claude.ai) Agent Skills 及同类 AI 编码助手。
 
 > 本仓库提供**分析方法论与技能指令**，不构成投资建议。数据解读须标注来源与时间截面。
 
@@ -113,7 +113,7 @@ austrian-economics-hayek-skills/
 
 ## 使用说明
 
-### 方式一：作为 Cursor 个人技能（推荐）
+### 方式一：作为 Claude 个人技能（推荐）
 
 1. 克隆本仓库：
 
@@ -121,21 +121,21 @@ austrian-economics-hayek-skills/
    git clone https://github.com/<your-username>/austrian-economics-hayek-skills.git
    ```
 
-2. 将 `skills/` 下子目录复制到 Cursor 个人技能路径：
+2. 将 `skills/` 下子目录复制到 Claude 个人技能路径：
 
    ```bash
    # Windows 示例
-   xcopy /E /I skills\austrian-macro-analysis %USERPROFILE%\.cursor\skills\austrian-macro-analysis
-   xcopy /E /I skills\hayek-macro-analysis %USERPROFILE%\.cursor\skills\hayek-macro-analysis
+   xcopy /E /I skills\austrian-macro-analysis %USERPROFILE%\.Claude\skills\austrian-macro-analysis
+   xcopy /E /I skills\hayek-macro-analysis %USERPROFILE%\.Claude\skills\hayek-macro-analysis
    ```
 
    ```bash
    # macOS / Linux 示例
-   cp -r skills/austrian-macro-analysis ~/.cursor/skills/
-   cp -r skills/hayek-macro-analysis ~/.cursor/skills/
+   cp -r skills/austrian-macro-analysis ~/.Claude/skills/
+   cp -r skills/hayek-macro-analysis ~/.Claude/skills/
    ```
 
-3. 在 Cursor 对话中显式调用，例如：
+3. 在 Claude 对话中显式调用，例如：
 
    > 使用 `austrian-macro-analysis` 技能，根据以下央行货币供应量数据写奥派解读……
 
@@ -143,7 +143,7 @@ austrian-economics-hayek-skills/
 
 ### 方式二：作为项目技能（团队共享）
 
-将 `skills/` 目录复制到目标项目的 `.cursor/skills/`，提交至业务仓库即可随项目分发。
+将 `skills/` 目录复制到目标项目的 `.Claude/skills/`，提交至业务仓库即可随项目分发。
 
 ### 技能选择指南
 
@@ -174,4 +174,4 @@ austrian-economics-hayek-skills/
 ## 致谢
 
 思想源泉：门格尔、庞巴维克、维塞尔、米塞斯、**哈耶克**及当代奥派学者。  
-技能格式遵循 [Cursor Agent Skills](https://cursor.com/docs) 规范。
+技能格式遵循 [Claude Agent Skills](https://Claude.com/docs) 规范。
